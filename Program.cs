@@ -1,14 +1,7 @@
-﻿IEnumerable<string> listOfDirectories = Directory.EnumerateDirectories("stores");
+﻿
+IEnumerable<string> allFilesInAllFolders = Directory.EnumerateFiles("stores", "sales.json", SearchOption.AllDirectories);
 
-foreach (var dir in listOfDirectories) {
-    Console.WriteLine(dir);
-}
-
-IEnumerable<string> files = Directory.EnumerateFiles("stores");
-
-foreach (var file in files)
+foreach (var file in allFilesInAllFolders)
 {
     Console.WriteLine(file);
 }
-
-

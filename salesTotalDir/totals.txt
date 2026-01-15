@@ -1,0 +1,11 @@
+Sales Summary
+----------------------------
+ Total Sales: $2012.2
+
+ Detauls
+  stores/sales.json: $88.88
+  stores/201/sales.json: $501.22
+  stores/203/sales.json: $99
+  stores/204/sales.json: $88.88
+  stores/202/sales.json: $1234.22
+
